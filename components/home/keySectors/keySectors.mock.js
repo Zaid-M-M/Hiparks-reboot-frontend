@@ -1,0 +1,51 @@
+export const keySectors = [
+  {
+    id: 1,
+    title: "Logistics & Supply chain",
+    bg: "/home/keysectors/supply.png",
+    link: "/logistics",
+    // colSpan: 1,
+    // rowSpan: 2,
+    // gradient: true,
+  },
+  {
+    id: 2,
+    title: "Asceptic Packaging",
+    bg: "/home/keysectors/package.png",
+    link: "/packaging",
+  },
+  {
+    id: 3,
+    title: "Auto & Auto Components",
+    bg: "/home/keysectors/auto.png",
+    link: "/automotive",
+  },
+  {
+    id: 4,
+    title: "Ecommerce",
+    bg: "/home/keysectors/ecommerce.png",
+    link: "/ecommerce",
+  },
+  {
+    id: 5,
+    title: "Renewable Energy",
+    bg: "/home/keysectors/energy.png",
+    link: "/renewable-energy",
+  },
+  {
+    id: 6,
+    title: "Engineering & Aerospace",
+    bg: "/home/keysectors/aero.png",
+    link: "/aerospace",
+  },
+  { id: 7, title: "FMCG", bg: "/home/keysectors/FMCG.png", link: "/fmcg" },
+  {
+    id: 8,
+    title: "Chemicals",
+    bg: "/home/keysectors/chemical.png",
+    link: "/chemical",
+    // colSpan: 1,
+    // rowSpan: 2,
+    // gradient: true,
+  },
+];
